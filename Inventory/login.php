@@ -123,7 +123,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <?php endif; ?>
 
         <form action="login.php" method="post">
-            <label for="username">Username</label>
+            <label for="username">User</label>
             <input id="username" name="username" type="text" autocomplete="username" required>
 
             <label for="password">Password</label>

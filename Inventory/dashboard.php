@@ -86,7 +86,7 @@ try {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Company</title>
+    <title>Company Dashboard</title>
     <style>
         :root {
             --dark-blue: #18324a;
